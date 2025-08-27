@@ -31,8 +31,8 @@ This project is a comprehensive Retrieval-Augmented Generation (RAG) system desi
 
 Clone the repository and install the required dependencies:
 ```bash
-git clone <your-repo-url>
-cd <your-repo-name>
+git clone [<your-repo-url>](https://github.com/SaifeddineDouidy/advanced-rag)
+cd advanced-rag
 pip install -r requirements.txt
 ```
 
