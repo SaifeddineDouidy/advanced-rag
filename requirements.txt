@@ -1,0 +1,21 @@
+# Core Frameworks
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+pydantic-settings
+
+# LangChain
+langchain
+langchain-google-genai # For the LLM
+langchain-huggingface # For local embeddings
+
+# Data Handling & PDF
+pymupdf
+
+# Vector Database
+faiss-cpu # Use faiss-gpu if you have a compatible GPU
+sentence-transformers # For the embedding models and reranker
+
+# Reranker
+sentence-transformers

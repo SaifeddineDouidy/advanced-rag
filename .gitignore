@@ -1,0 +1,24 @@
+# Virtual Environment
+venv/
+.venv/
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE settings
+.vscode/
+.idea/
+
+# Generated Indexes
+faiss_indexes/
+
+# Local Data & Debugging
+data/
+src/helper/
+
+# Notebooks
+.ipynb_checkpoints
